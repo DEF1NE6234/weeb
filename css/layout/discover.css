@@ -1,0 +1,58 @@
+.discover {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: calc(4 * var(--space-l)) 0;
+}
+.discover__container {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-l);
+}
+.discover__text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: var(--space-m);
+    text-align: center;
+}
+.discover__name {
+    color: var(--text-color-primary);
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+.discover__title {
+    color: var(--text-color-primary);
+    font-weight: extra-bold;
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+}
+.discover__label {
+    color: var(--text-color-primary);
+    font-weight: 200;
+    font-size: clamp(1rem, 4vw, 1.125rem);
+}
+.discover__link {
+    color: var(--text-color-primary);
+    font-weight: medium;
+    font-size: 1.25rem;
+}
+.discover__img {
+    width: 56vw;
+}
+
+@media screen and (min-width: 744px) {
+    .discover__container {
+        justify-content: space-between;
+        flex-direction: row;
+    }
+    .discover__text {
+        text-align: left;
+        align-items: flex-start;
+    }
+    .discover__img {
+        width: 26vw;
+    }
+}

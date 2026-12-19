@@ -1,0 +1,88 @@
+.comet {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--background-color-thirdy);
+}
+.comet__container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: var(--space-l) 0;
+    gap: var(--space-l);
+}
+
+.comet__text {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-m);
+}
+.comet__name {
+    color: var(--text-color-primary);
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+.comet__title {
+    color: var(--text-color-primary);
+    font-weight: 750;
+    font-size: clamp(1.25rem, 10vw, 2.5rem);
+}
+
+.comet__button {
+    color: var(--text-color-primary);
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+.comet__img {
+    width: 100%;
+    border-radius: var(--border-radius-l);
+    box-shadow: var(--box-shadow-1);
+}
+
+.comet__cometer-img {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+.comet__cometer {
+    display: flex;
+    gap: var(--space-m);
+    align-items: center;
+    justify-content: center;
+}
+.comet__card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--space-m);
+}
+
+.comet__card-label {
+    color: var(--text-color-primary);
+    font-weight: regular;
+    font-size: 1.125rem;
+}
+.comet__location {
+    color: var(--text-color-primary);
+    font-weight: regular;
+    font-size: 1.125rem;
+}
+.comet__names {
+    color: var(--text-color-primary);
+    font-weight: regular;
+    font-size: 1rem;
+}
+@media screen and (min-width: 744px) {
+    .comet__img {
+        width: 24vw;
+    }
+    .comet__container {
+        flex-direction: row;
+    }
+}

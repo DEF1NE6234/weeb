@@ -1,0 +1,40 @@
+.companies {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.companies__container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+    align-items: center;
+    justify-content: center;
+}
+.companies__title {
+    color: var(--text-color-primary);
+    font-weight: extra-bold;
+    font-size: clamp(2.5rem, 10vw, 3.5rem);
+    text-align: center;
+}
+.companies__box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+}
+.companies__link {
+    display: flex;
+    gap: var(--space-s);
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color-primary);
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+@media screen and (min-width: 883px) {
+    .companies__box {
+        justify-content: space-between;
+    }
+}

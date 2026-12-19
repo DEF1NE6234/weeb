@@ -1,0 +1,113 @@
+.header {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    box-shadow:
+        var(--box-shadow-1),
+        inset var(--box-shadow-2);
+    border-radius: var(--border-radius-m);
+    background-color: var(--background-color-primary);
+    padding: var(--space-s);
+    position: sticky;
+    z-index: 1000;
+    top: 1rem;
+}
+.header__container {
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.header__logo {
+    color: var(--text-color-primary);
+    font-weight: var(--font-weight-l);
+    font-size: 2rem;
+}
+.header__open {
+    width: 28px;
+    height: 20px;
+}
+.header__close {
+    width: 40px;
+    height: 40px;
+}
+.header__button,
+.header__close-img,
+.nav {
+    display: none;
+}
+.header__button:checked ~ .nav {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-l);
+}
+.header__button:checked ~ .header__label .header__close-img {
+    display: block;
+}
+.header__button:checked ~ .header__label .header__open-img {
+    display: none;
+}
+.header__button:checked ~ .nav .nav__button {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav__link {
+    color: var(--text-color-primary);
+    font-weight: var(--font-weight-m);
+    font-size: 1rem;
+}
+.nav__list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-m);
+    align-items: center;
+}
+
+.nav__log {
+    color: var(--text-color-primary);
+    font-weight: var(--font-weight-m);
+    font-size: 1rem;
+    background: none;
+    border: none;
+}
+.nav__join {
+    color: var(--text-color-primary);
+    font-weight: var(--font-weight-m);
+    font-size: 1rem;
+    background-color: var(--background-color-button-primary);
+    padding: var(--space-s) var(--space-l);
+    border-radius: var(--border-radius-s);
+}
+
+@media screen and (min-width: 744px) {
+    .header__open-img {
+        display: none;
+    }
+    .nav {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        gap: var(--space-l);
+    }
+    .nav__list {
+        display: flex;
+        flex-direction: row;
+        gap: var(--space-m);
+    }
+    .nav__button {
+        display: flex;
+
+        gap: var(--space-m);
+    }
+}
