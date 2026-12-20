@@ -9,7 +9,7 @@
     <body>
         <header class="header">
             <div class="container header__container">
-                <a class="header__logo">weeb</a>
+                <a class="header__logo" href="index.html">weeb</a>
                 <input type="checkbox" id="burger" class="header__button" />
                 <label for="burger" class="header__label">
                     <img
@@ -26,16 +26,16 @@
                 <nav class="nav">
                     <ul class="nav__list">
                         <li class="nav__item">
-                            <a class="nav__link">About Us</a>
+                            <a class="nav__link" href="#about">About Us</a>
                         </li>
                         <li class="nav__item">
-                            <a class="nav__link">Solutions</a>
+                            <a class="nav__link" href="#solut">Solutions</a>
                         </li>
                         <li class="nav__item">
-                            <a class="nav__link">Pricing</a>
+                            <a class="nav__link" href="#price">Pricing</a>
                         </li>
                         <li class="nav__item">
-                            <a class="nav__link">Resources</a>
+                            <a class="nav__link" href="#res">Resources</a>
                         </li>
                     </ul>
                     <div class="nav__button">
@@ -46,10 +46,14 @@
             </div>
         </header>
         <main>
-            <section class="hero">
+            <section class="hero" id="about">
                 <div class="container hero__container">
                     <div class="hero__text">
-                        <h1 class="hero__title">Design Faster & Better</h1>
+                        <h1 class="hero__title">
+                            Design <span class="hero__span-1">Faster</span>
+                            <span class="hero__span-2">&</span>
+                            <span class="hero__span-3">Better</span>
+                        </h1>
                         <p class="hero__label">
                             Sit elit feugiat turpis sed integer integer accumsan
                             turpis. Sed suspendisse nec lorem mauris. Pharetra,
@@ -115,7 +119,7 @@
                     </div>
                 </div>
             </section>
-            <section class="discover">
+            <section class="discover" id="solut">
                 <div class="container discover__container">
                     <div class="discover__text">
                         <p class="discover__name">DISCOVER</p>
@@ -203,7 +207,7 @@
                     />
                 </div>
             </section>
-            <section class="comet">
+            <section class="comet" id="price">
                 <div class="container comet__container">
                     <div class="comet__text">
                         <p class="comet__name">TESTIMONIALS</p>
@@ -237,7 +241,7 @@
                     </div>
                 </div>
             </section>
-            <section class="cards">
+            <section class="cards" id="res">
                 <div class="container cards__container">
                     <div class="cards__logo">
                         <h2 class="cards__title">Design events near your</h2>
@@ -284,5 +288,98 @@
                 </div>
             </section>
         </main>
+        <footer class="footer">
+            <div class="container footer__container">
+                <div class="footer__part-1">
+                    <p class="footer__title">weeb</p>
+                    <div class="footer__table">
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">PRODUCT</p>
+                            <p class="footer__table-item">Pricing</p>
+                            <p class="footer__table-item">Overwiew</p>
+                            <p class="footer__table-item">Browse</p>
+                            <p class="footer__table-item">Accessibility</p>
+                            <p class="footer__table-item">Five</p>
+                        </div>
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">SOLUTIONS</p>
+                            <p class="footer__table-item">Brainstorming</p>
+                            <p class="footer__table-item">Ideation</p>
+                            <p class="footer__table-item">Wireframing</p>
+                            <p class="footer__table-item">Research</p>
+                        </div>
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">RESOURCES</p>
+                            <p class="footer__table-item">Help Center</p>
+                            <p class="footer__table-item">Blog</p>
+                            <p class="footer__table-item">Tutorials</p>
+                        </div>
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">COMPANY</p>
+                            <p class="footer__table-item">About</p>
+                            <p class="footer__table-item">Press</p>
+                            <p class="footer__table-item">Events</p>
+                            <p class="footer__table-item">Careers</p>
+                        </div>
+                    </div>
+                </div>
+                <hr class="footer__line" />
+                <div class="footer__part-2">
+                    <p class="footer__label">
+                        @ 2023 Weeb, Inc. All rights reserved.
+                    </p>
+                    <ul class="footer__icons">
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.youtube.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/youtube.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.facebook.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/facebook.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a class="footer__link" href="https://x.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/twitter.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.instagram.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/instagram.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.linkedin.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/linkedin.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
     </body>
 </html>

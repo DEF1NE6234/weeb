@@ -57,3 +57,30 @@
     width: 90%;
     border-radius: var(--border-radius-m);
 }
+
+.hero__span-1 {
+    text-decoration: underline;
+    text-decoration-color: var(--text-cut-color-primary);
+}
+
+.hero__span-2 {
+    color: var(--text-cut-color-secondary);
+}
+
+.hero__span-3 {
+    position: relative;
+    display: inline-block;
+    line-height: 1;
+    z-index: 1;
+}
+
+.hero__span-3::before {
+    content: "";
+    position: absolute;
+    left: 0.45rem;
+    right: 0;
+    top: 1.5rem;
+    height: 0.625rem;
+    background-color: #c084fc;
+    z-index: -1;
+}

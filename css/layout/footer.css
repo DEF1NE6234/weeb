@@ -1,0 +1,103 @@
+.footer {
+    width: 100%;
+    background-color: var(--background-color-squerty);
+    border-top: solid 1px var(--text-color-thirdy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: vaR(--space-m);
+}
+.footer__container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+}
+
+.footer__part-1 {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-m);
+    align-items: center;
+    justify-content: center;
+}
+.footer__title {
+    color: var(--text-color-secondary);
+    font-weight: bold;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.footer__table {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+    align-items: center;
+    justify-content: center;
+}
+.footer__table-part {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-s);
+    text-align: center;
+}
+.footer__table-title {
+    color: var(--text-color-thirdy);
+    font-weight: medium;
+    font-size: 1rem;
+}
+
+.footer__table-item {
+    color: var(--text-color-secondary);
+    font-weight: regular;
+    font-size: 1rem;
+}
+.footer__line {
+    width: 100%;
+    height: 1px;
+    background-color: var(--text-color-thirdy);
+    border: none;
+}
+
+.footer__part-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: var(--space-m);
+}
+
+.footer__label {
+    color: var(--text-color-secondary);
+    font-weight: regular;
+    font-size: 1rem;
+}
+
+.footer__icons {
+    display: flex;
+    gap: var(--space-m);
+    align-items: center;
+    justify-content: center;
+}
+
+@media screen and (min-width: 744px) {
+    .footer__part-1 {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+    }
+    .footer__table {
+        flex-direction: row;
+        justify-content: space-between;
+        width: 60%;
+    }
+    .footer__table-part {
+        gap: var(--space-l);
+    }
+    .footer__part-2 {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
