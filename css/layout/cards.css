@@ -1,0 +1,117 @@
+.cards {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--background-color-squerty);
+    padding: var(--space-l);
+}
+.cards__container {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: var(--space-l);
+}
+.cards__logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+    text-align: center;
+}
+.cards__title {
+    color: var(--text-color-secondary);
+    font-weight: bold;
+    font-size: clamp(2.5rem, 10vw, 3rem);
+}
+.cards__label {
+    color: var(--text-color-squerty);
+    font-weight: medium;
+    font-size: 1rem;
+}
+.cards__box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+}
+.cards__card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: var(--space-m);
+}
+.cards__img {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    border-radius: var(--border-radius-m);
+    aspect-ratio: 3 / 2;
+    width: 100%;
+    padding: var(--space-m);
+}
+
+.img-1 {
+    background: url("../../img/cards/cowboy.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.img-2 {
+    background: url("../../img/cards/Festival.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.img-3 {
+    background: url("../../img/cards/Father-day.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.cards__category-1 {
+    color: var(--text-color-squerty);
+    background-color: var(--background-color-button-secondary);
+    border-radius: var(--border-radius-s);
+    padding: var(--space-s);
+    font-weight: regular;
+    font-size: 0.875rem;
+}
+.cards__category-2 {
+    color: var(--text-color-secondary);
+    font-weight: medium;
+    font-size: 1rem;
+}
+
+.cards__text-label {
+    color: var(--text-color-secondary);
+    font-weight: bold;
+    font-size: clamp(1.5rem, 6vw, 2rem);
+}
+
+.cards__link {
+    color: var(--text-color-squerty);
+    font-weight: medium;
+    font-size: 1rem;
+}
+
+@media screen and (min-width: 744px) {
+    .cards__logo {
+        justify-content: space-between;
+        flex-direction: row;
+        width: 100%;
+    }
+    .cards__box {
+        justify-content: space-between;
+        flex-direction: row;
+        gap: var(--space-m);
+    }
+    .cards__card {
+        width: calc((100% - 2 * var(--space-m)) / 3);
+    }
+}
