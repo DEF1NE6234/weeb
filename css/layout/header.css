@@ -15,6 +15,7 @@
     top: 1rem;
 }
 .header__container {
+    overflow: hidden;
     width: 95%;
     display: flex;
     align-items: center;
@@ -26,40 +27,6 @@
     color: var(--text-color-primary);
     font-weight: var(--font-weight-l);
     font-size: 2rem;
-}
-.header__open {
-    width: 28px;
-    height: 20px;
-}
-.header__close {
-    width: 40px;
-    height: 40px;
-}
-.header__button,
-.header__close-img,
-.nav {
-    display: none;
-}
-.header__button:checked ~ .nav {
-    display: flex;
-    width: 100%;
-    flex-direction: column;
-
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-l);
-}
-.header__button:checked ~ .header__label .header__close-img {
-    display: block;
-}
-.header__button:checked ~ .header__label .header__open-img {
-    display: none;
-}
-.header__button:checked ~ .nav .nav__button {
-    display: flex;
-    width: 100%;
-    align-items: center;
-    justify-content: space-around;
 }
 
 .nav__link {
@@ -89,9 +56,64 @@
     padding: var(--space-s) var(--space-l);
     border-radius: var(--border-radius-s);
 }
+.nav__join:hover {
+    opacity: 0.9;
+    transform: scale(1.1);
+}
+.header__button {
+    display: none;
+}
+.header__label {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    right: 1rem;
+    top: 0.4rem;
+}
+.nav {
+    height: 1px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-l);
+    transform: translateY(-500px) scale(0.001);
+    transition: transform 0.5s ease;
+}
+.header__line {
+    color: var(--text-color-primary);
+    font-weight: 700;
+    transition: transform 0.5s ease;
+}
+.header__button:checked ~ .header__label .header__line-1 {
+    transform: rotate(45deg);
+    position: absolute;
+}
+.header__button:checked ~ .header__label .header__line-2 {
+    transform: rotate(135deg);
+    position: absolute;
+}
+.header__button:checked ~ .header__label {
+    align-items: center;
+    justify-content: center;
+    top: 1.2rem;
+    right: 1.2rem;
+}
+.header__button:checked ~ .nav {
+    display: flex;
+    height: fit-content;
+    flex-direction: column;
+    width: 100%;
+    gap: var(--space-l);
+    transform: translateY(0px) scale(1);
+}
 
+.header__button:checked ~ .nav .nav__button {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+}
 @media screen and (min-width: 744px) {
-    .header__open-img {
+    .header__label {
         display: none;
     }
     .nav {
@@ -99,6 +121,8 @@
         flex-direction: row;
         justify-content: space-around;
         gap: var(--space-l);
+        align-items: center;
+        transform: translateY(0px);
     }
     .nav__list {
         display: flex;

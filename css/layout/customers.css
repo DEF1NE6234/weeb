@@ -42,6 +42,12 @@
 .customers__img {
     width: 56vw;
 }
+.customers__title-part-1 {
+    color: var(--text-cut-color-primary);
+}
+.customers__title-part-2 {
+    background-color: var(--text-cut-color-squerty);
+}
 
 @media screen and (min-width: 744px) {
     .customers__container {
