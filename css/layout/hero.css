@@ -37,12 +37,22 @@
     gap: var(--space-m);
 }
 .hero__join {
+    border: none;
     color: var(--text-color-primary);
     font-weight: var(--font-weight-m);
     font-size: 1rem;
     background-color: var(--background-color-button-primary);
     padding: var(--space-s) var(--space-l);
     border-radius: var(--border-radius-s);
+    transition: padding 0.25s ease;
+}
+.hero__join:hover {
+    background-color: var(--background-color-hover-secondary);
+    padding: calc(1.1 * var(--space-s)) calc(1.1 * var(--space-l));
+}
+.hero__join:active {
+    background-color: var(--background-color-active-secondary);
+    padding: calc(1.2 * var(--space-s)) calc(1.2 * var(--space-l));
 }
 .hero__view {
     color: var(--text-color-primary);
@@ -52,6 +62,17 @@
     padding: var(--space-s) var(--space-l);
     border-radius: var(--border-radius-s);
     border: solid 2px var(--background-color-squerty);
+    transition:
+        outline 0.4s ease,
+        padding 0.25s ease;
+}
+.hero__view:hover {
+    outline: solid 2px var(--background-color-squerty);
+    padding: calc(0.9 * var(--space-s)) calc(0.9 * var(--space-l));
+    outline-offset: 4px;
+}
+.hero__view:active {
+    padding: calc(1.1 * var(--space-s)) calc(1.1 * var(--space-l));
 }
 .hero__img {
     width: 90%;

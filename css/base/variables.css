@@ -28,6 +28,12 @@
     --background-color-button-primary: #9333ea;
     --background-color-button-secondary: #f3e8ff;
 
+    --background-color-hover-primary: rgba(255, 255, 255, 0.1);
+    --background-color-active-primary: rgba(255, 255, 255, 0.25);
+
+    --background-color-hover-secondary: rgb(163, 82, 237);
+    --background-color-active-secondary: rgb(190, 133, 242);
+
     --font-weight-s: 200;
     --font-weight-m: 500;
     --font-weight-l: 700;
