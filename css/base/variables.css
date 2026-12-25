@@ -3,7 +3,7 @@
     --container-min-width: 390px;
 
     --bg-color-primary: #b0cab7;
-    --bg-color-secondary: #d0e1c4;
+    --bg-color-secondary: #deedcd;
     --bg-color-thirdy: #958b76;
     --bg-color-quadruple: #8c9c84;
 
@@ -21,5 +21,5 @@
     --space-m: 1rem;
     --space-l: 2rem;
 
-    --basik-border-style: 2px dotted var(--bg-color-quadruple);
+    --basik-border-style: 5px dashed var(--bg-color-quadruple);
 }
