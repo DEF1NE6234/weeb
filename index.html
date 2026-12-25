@@ -3,126 +3,387 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=Alumni+Sans:ital,wght@0,100..900;1,100..900&family=Bebas+Neue&family=Geist+Pixel&family=Noto+Sans+Saurashtra&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
-            rel="stylesheet"
-        />
-        <title>sleep</title>
         <link rel="stylesheet" href="css/main.css" />
+        <title>weeb</title>
     </head>
     <body>
         <header class="header">
             <div class="container header__container">
-                <div class="header__logo">
-                    <img
-                        class="header__logo-img"
-                        src="img/header-logo-img.png"
-                        alt="===png==="
-                    />
-                    <p class="header__title">DREAM</p>
-                </div>
-                <input type="checkbox" id="burger" class="header__toggle" />
+                <a class="header__logo" href="index.html">weeb</a>
+                <input type="checkbox" id="burger" class="header__button" />
                 <label for="burger" class="header__label">
-                    <span class="header__line header__line-1"></span>
-                    <span class="header__line header__line-2"></span>
-                    <span class="header__line header__line-3"></span>
+                    <span class="header__line header__line-1">⸺</span>
+                    <span class="header__line header__line-2">⸺</span>
                 </label>
                 <nav class="nav">
-                    <div class="nav__search">
-                        <input type="text" id="search" class="nav__input" />
-                        <label for="search" class="nav__label">
-                            <img
-                                class="nav__search-icon"
-                                src="img/svg/search.svg"
-                                alt="===svg==="
-                            />
-                        </label>
-                    </div>
                     <ul class="nav__list">
                         <li class="nav__item">
-                            <a class="nav__link">ГОЛОВНА</a>
+                            <a class="nav__link" href="#about">About Us</a>
                         </li>
                         <li class="nav__item">
-                            <a class="nav__link">ПРО СОН</a>
+                            <a class="nav__link" href="#solut">Solutions</a>
                         </li>
                         <li class="nav__item">
-                            <a class="nav__link">ДЖЕРЕЛА</a>
+                            <a class="nav__link" href="#price">Pricing</a>
+                        </li>
+                        <li class="nav__item">
+                            <a class="nav__link" href="#res">Resources</a>
                         </li>
                     </ul>
+                    <div class="nav__button">
+                        <button type="button" class="nav__log">Log In</button>
+                        <button type="button" class="nav__join">
+                            Join Now
+                        </button>
+                    </div>
                 </nav>
             </div>
         </header>
         <main>
-            <section class="hero">
+            <section class="hero" id="about">
                 <div class="container hero__container">
-                    <div class="hero__part-1">
-                        <div class="hero__text-block-1">
-                            <h1 class="hero__title-1">COH</h1>
-                            <p class="hero__sub-title-1">
-                                його види, факти та інше...
-                            </p>
-                        </div>
-                        <div class="hero__img-block-1">
-                            <div class="hero__icons">
-                                <img
-                                    class="hero__icon"
-                                    src="img/svg/spiral.svg"
-                                    alt="===svg==="
-                                />
-                                <img
-                                    class="hero__icon"
-                                    src="img/svg/spiral.svg"
-                                    alt="===svg==="
-                                />
-                            </div>
-                            <img
-                                class="hero__img-1"
-                                src="img/dog.jpg"
-                                alt="===jpg==="
-                            />
+                    <div class="hero__text">
+                        <h1 class="hero__title">
+                            Design <span class="hero__span-1">Faster</span>
+                            <span class="hero__span-2">&</span>
+                            <span class="hero__span-3">Better</span>
+                        </h1>
+                        <p class="hero__label">
+                            Sit elit feugiat turpis sed integer integer accumsan
+                            turpis. Sed suspendisse nec lorem mauris. Pharetra,
+                            eu imperdiet ipsum ultrices amet, dui sit
+                            suspendisse.
+                        </p>
+                        <div class="hero__button">
+                            <button type="button" class="hero__join">
+                                Join Now
+                            </button>
+                            <button type="button" class="hero__view">
+                                View Demo
+                            </button>
                         </div>
                     </div>
-                    <div class="hero__part-2">
-                        <div class="hero__img-block-2">
+                    <img
+                        class="hero__img"
+                        src="img/design/Desktop-Design.jpg"
+                        alt="===jpg==="
+                    />
+                </div>
+            </section>
+            <section class="companies">
+                <div class="container companies__container">
+                    <h2 class="companies__title">Join Leading Companies</h2>
+                    <div class="companies__box">
+                        <a class="companies__link" href="#">
                             <img
-                                class="hero__img-2"
-                                src="img/cat.jpg"
+                                class="companies__svg"
+                                src="img/icons/companies/SmartFinder.svg"
+                                alt="===svg==="
+                            />
+                            SmartFinder
+                        </a>
+                        <a class="companies__link" href="#">
+                            <img
+                                class="companies__svg"
+                                src="img/icons/companies/Zoomerr.svg"
+                                alt="===svg==="
+                            />
+                            Zoomerr
+                        </a>
+                        <a class="companies__link" href="#">
+                            <img
+                                class="companies__svg"
+                                src="img/icons/companies/SHELLS.svg"
+                                alt="===svg==="
+                            />
+                            SHELLS
+                        </a>
+                        <a class="companies__link" href="#">
+                            <img
+                                class="companies__svg"
+                                src="img/icons/companies/WAWES.svg"
+                                alt="===svg==="
+                            />
+                            WAWES
+                        </a>
+                        <a class="companies__link" href="#">
+                            <img
+                                class="companies__svg"
+                                src="img/icons/companies/ArtVenue.svg"
+                                alt="===svg==="
+                            />
+                            ArtVenue
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <section class="discover" id="solut">
+                <div class="container discover__container">
+                    <div class="discover__text">
+                        <p class="discover__name">DISCOVER</p>
+                        <h4 class="discover__title">
+                            <span class="discover__label-part-1"
+                                >Unlimited</span
+                            >
+                            <span class="discover__label-part-2">idea</span>s
+                            for your next great projects
+                        </h4>
+                        <p class="discover__label">
+                            Unlimited ideas for your next great projects
+                            Scelerisque auctor dolor diam tortor, fames faucibus
+                            non interdum nunc. Ultrices nibh sapien elit gravida
+                            ac, rutrum molestie adipiscing lacinia.
+                        </p>
+                        <a class="discover__link">Discover Ideas ></a>
+                    </div>
+                    <img
+                        class="discover__img"
+                        src="img/design/Shapes.svg"
+                        alt="===png==="
+                    />
+                </div>
+            </section>
+            <section class="powerful">
+                <div class="container powerful__container">
+                    <div class="powerful__text">
+                        <p class="powerful__name">POWERFUL</p>
+                        <h4 class="powerful__title">
+                            All the tools you can imagine
+                        </h4>
+                        <p class="powerful__label">
+                            Unlimited ideas for your next great projects
+                            Scelerisque auctor dolor diam tortor, fames faucibus
+                            non interdum nunc. Ultrices nibh sapien elit gravida
+                            ac, rutrum molestie adipiscing lacinia.
+                        </p>
+                    </div>
+                    <img
+                        class="powerful__img"
+                        src="img/design/Desktop-Design.jpg"
+                        alt="===jpg==="
+                    />
+                </div>
+            </section>
+            <section class="customers">
+                <div class="container customers__container">
+                    <div class="customers__text">
+                        <p class="customers__name">CUSTOMERS</p>
+                        <h4 class="customers__title">
+                            <span class="customers__title-part-1">Target</span>
+                            <span class="customers__title-part-2">cu</span
+                            >stomers with our powerful AI kit
+                        </h4>
+                        <p class="customers__label">
+                            Unlimited ideas for your next great projects
+                            Scelerisque auctor dolor diam tortor, fames faucibus
+                            non interdum nunc. Ultrices nibh sapien elit gravida
+                            ac, rutrum molestie adipiscing lacinia.
+                        </p>
+                        <a class="customers__link"
+                            >How Targeting Customers Works >
+                        </a>
+                    </div>
+                    <img
+                        class="customers__img"
+                        src="img/design/Square.svg"
+                        alt="===png==="
+                    />
+                </div>
+            </section>
+            <section class="speed">
+                <div class="container speed__container">
+                    <div class="speed__text">
+                        <p class="speed__name">SPEED</p>
+                        <h4 class="speed__title">
+                            Work fast, w/o interruptions
+                        </h4>
+                        <p class="speed__label">
+                            Unlimited ideas for your next great projects
+                            Scelerisque auctor dolor diam tortor, fames faucibus
+                            non interdum nunc. Ultrices nibh sapien elit gravida
+                            ac, rutrum molestie adipiscing lacinia.
+                        </p>
+                    </div>
+                    <img
+                        class="speed__img"
+                        src="img/design/Desktop-Design.jpg"
+                        alt="===jpg==="
+                    />
+                </div>
+            </section>
+            <section class="comet" id="price">
+                <div class="container comet__container">
+                    <div class="comet__text">
+                        <p class="comet__name">TESTIMONIALS</p>
+                        <h2 class="comet__title">
+                            Bigapp got to the next level
+                        </h2>
+                        <a href="#" class="comet__button">View Case Study ></a>
+                    </div>
+                    <img
+                        class="comet__img"
+                        src="img/design/Mobile-Design.jpg"
+                        alt="===jpg==="
+                    />
+                    <div class="comet__card">
+                        <p class="comet__card-label">
+                            “Viverra viverra nibh enim et aliquam, enim. Tempor,
+                            sit mus viverra orci dui consequat turpis
+                            scelerisque faucibus.”
+                        </p>
+                        <div class="comet__cometer">
+                            <img
+                                class="comet__cometer-img"
+                                src="img/human.jpg"
                                 alt="===jpg==="
                             />
-                            <span class="hero__line"></span>
-                        </div>
-                        <div class="hero__text-block-2">
-                            <div class="hero__text-block-part-1">
-                                <div class="hero__mini-label">
-                                    <img
-                                        class="hero__Z"
-                                        src="img/ZZZ.png"
-                                        alt="===png==="
-                                    />
-                                    <p class="hero__sub-title-2">ЯК ЦЕ,</p>
-                                </div>
-                                <h2 class="hero__title-2">ЗАСНУТИ</h2>
-                            </div>
-                            <div class="hero__text-block-part-2">
-                                <img
-                                    class="hero__lamp"
-                                    src="img/svg/lamp.svg"
-                                    alt="===svg==="
-                                />
-                                <p class="hero__label">
-                                    Засинання — це дивовижний і водночас
-                                    абсолютно природний процес, під час якого
-                                    наш організм поступово вимикає активне
-                                    сприйняття світу, щоб відпочити, відновитися
-                                    й навести лад у спогадах.
-                                </p>
+                            <div class="comet__cometer-name">
+                                <p class="comet__names">Rwanda Melflor</p>
+                                <p class="comet__location">Co-founder Bigapp</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
+            <section class="cards" id="res">
+                <div class="container cards__container">
+                    <div class="cards__logo">
+                        <h2 class="cards__title">Design events near your</h2>
+                        <a href="#" class="cards__label">Explore Events ></a>
+                    </div>
+                    <div class="cards__box">
+                        <div class="cards__card">
+                            <div class="cards__img img-1">
+                                <p class="cards__category-1">Design Thinking</p>
+                            </div>
+                            <div class="cards__text">
+                                <p class="cards__category-2">Design Thinking</p>
+                                <h3 class="cards__text-label">
+                                    Wild Horse Event
+                                </h3>
+                            </div>
+                            <a href="#" class="cards__link">Buy Tickets ></a>
+                        </div>
+                        <div class="cards__card">
+                            <div class="cards__img img-2">
+                                <p class="cards__category-1">Festival</p>
+                            </div>
+                            <div class="cards__text">
+                                <p class="cards__category-2">Festival</p>
+                                <h3 class="cards__text-label">
+                                    Musik & Colors
+                                </h3>
+                            </div>
+                            <a href="#" class="cards__link">Buy Tickets ></a>
+                        </div>
+                        <div class="cards__card">
+                            <div class="cards__img img-3">
+                                <p class="cards__category-1">Bootcamp</p>
+                            </div>
+                            <div class="cards__text">
+                                <p class="cards__category-2">Bootcamp</p>
+                                <h3 class="cards__text-label">
+                                    Happy Father`s Day
+                                </h3>
+                            </div>
+                            <a href="#" class="cards__link">Buy Tickets ></a>
+                        </div>
+                    </div>
+                </div>
+            </section>
         </main>
+        <footer class="footer">
+            <div class="container footer__container">
+                <div class="footer__part-1">
+                    <p class="footer__title">weeb</p>
+                    <div class="footer__table">
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">PRODUCT</p>
+                            <p class="footer__table-item">Pricing</p>
+                            <p class="footer__table-item">Overwiew</p>
+                            <p class="footer__table-item">Browse</p>
+                            <p class="footer__table-item">Accessibility</p>
+                            <p class="footer__table-item">Five</p>
+                        </div>
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">SOLUTIONS</p>
+                            <p class="footer__table-item">Brainstorming</p>
+                            <p class="footer__table-item">Ideation</p>
+                            <p class="footer__table-item">Wireframing</p>
+                            <p class="footer__table-item">Research</p>
+                        </div>
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">RESOURCES</p>
+                            <p class="footer__table-item">Help Center</p>
+                            <p class="footer__table-item">Blog</p>
+                            <p class="footer__table-item">Tutorials</p>
+                        </div>
+                        <div class="footer__table-part">
+                            <p class="footer__table-title">COMPANY</p>
+                            <p class="footer__table-item">About</p>
+                            <p class="footer__table-item">Press</p>
+                            <p class="footer__table-item">Events</p>
+                            <p class="footer__table-item">Careers</p>
+                        </div>
+                    </div>
+                </div>
+                <hr class="footer__line" />
+                <div class="footer__part-2">
+                    <p class="footer__label">
+                        @ 2023 Weeb, Inc. All rights reserved.
+                    </p>
+                    <ul class="footer__icons">
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.youtube.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/youtube.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.facebook.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/facebook.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a class="footer__link" href="https://x.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/twitter.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.instagram.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/instagram.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                        <li class="footer__item-icon">
+                            <a
+                                class="footer__link"
+                                href="https://www.linkedin.com/"
+                                ><img
+                                    class="footer__icon"
+                                    src="img/icons/footer/linkedin.svg"
+                                    alt="===jpg==="
+                            /></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
     </body>
 </html>
