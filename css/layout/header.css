@@ -162,7 +162,12 @@
     gap: var(--space-l);
     transform: translateY(0px) scale(1);
 }
-
+.nav__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+}
 .header__button:checked ~ .nav .nav__button {
     display: flex;
     justify-content: space-around;
